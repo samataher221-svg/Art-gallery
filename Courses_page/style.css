@@ -1,0 +1,251 @@
+body{
+    background-color: #1a1a1a;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5vw;
+    border-bottom: 1px solid #414141;
+  }
+  
+  .brand {
+      color: #ffffff;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    font-size: 0.95rem;
+  }
+  
+  .nav-links a {
+    color: #b0b0b0;
+    transition: color 0.2s ease;
+  }
+  
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: #ffffff;
+  }
+  
+  
+  .nav-links a.sign-up {
+    color: #111;
+    background-color: #f5f5f5;
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: All 0.2s ease;
+  }
+  
+  .sign-up:hover {
+      box-shadow: 0 0 10px 0 rgb(255, 255, 255);
+  }
+  
+
+.top{
+margin: 90px;
+font-size: larger;
+}
+
+h2{
+  color: white;
+}
+.box1{
+ display: flex;
+ flex-wrap: wrap;
+ width: auto;
+ gap: 50px;
+ margin: 90px;
+  justify-content: center;
+
+
+}
+
+.box2{
+ display: flex;
+ flex-wrap: wrap;
+ width: auto;
+ gap: 50px;
+ margin: 90px;
+ justify-content: center;
+
+}
+
+ .box3{
+ display: flex;
+ flex-wrap: wrap;
+ width: auto;
+ gap: 50px;
+ margin: 90px;
+ justify-content: center;
+}
+
+ .box4{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  margin: 90px;
+ 
+ justify-content: center;
+}
+
+.site-footer {
+border-top: 1px solid #1f1f1f;
+padding: 40px 5vw 60px;
+display: flex;
+flex-wrap: wrap;
+gap: 40px;
+justify-content: space-between;
+}
+
+.footer-brand {
+min-width: 200px;
+}
+
+.social-icons {
+padding-top: 3rem;
+display: flex;
+gap: 15px;
+margin-top: 12px;
+color: #8c8c8c;
+font-size: 0.9rem;
+}
+
+
+.social-icons img{
+width: 25px;
+
+}
+
+.button{
+background-color: white;
+color: black;
+padding: 10px;
+display: block;
+width: fit-content;
+margin: 0 auto;
+position: relative;
+top: -30px;
+border-radius: 10px;
+}
+
+a{
+color: black;
+text-decoration: none;
+}    
+
+.site-footer {
+    border-top: 1px solid #414141;
+    padding: 40px 5vw 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+  }
+  
+  .footer-brand {
+    min-width: 200px;
+  }
+  
+  .social-icons {
+    padding-top: 3rem;
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+    color: #8c8c8c;
+    font-size: 0.9rem;
+  }
+  
+  
+  .social-icons img{
+    width: 25px;
+  
+  }
+  
+  .footer-columns {
+    display: flex;
+    gap: 10rem;
+  }
+  
+  .footer-column{
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+  }
+  
+  .footer-column p {
+    margin: 0 0 10px;
+    font-weight: 600;
+  }
+  
+  
+  .footer-column a {
+    color: #8c8c8c;
+    font-size: 0.9rem;
+  }
+
+/* Responsive CSS */
+
+@media screen and (max-width: 768px) {
+.site-header {
+flex-direction: column;
+gap: 16px;
+}
+
+.nav-links {
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.footer-columns {
+width: 100%;
+gap: 2rem;
+justify-content: center;
+}
+
+
+.top {
+margin: 40px 10px;
+}
+
+.button {
+top: -20px;
+padding: 8px;
+}
+}
+
+@media screen and (max-width: 480px) {
+.top h1 {
+font-size: 1.5rem;
+}
+
+
+.box1, .box2, .box3, .box4 {
+margin: 30px 10px;
+gap: 20px;
+}
+
+.nav-links a {
+font-size: 0.9rem;
+}
+
+.footer-columns {
+gap: 15px;
+}
+}
+

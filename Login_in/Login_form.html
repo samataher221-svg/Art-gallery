@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery - Login in</title>
+    <link rel="stylesheet" href="login.css">
+
+</head>
+<body>
+
+    <!-- NAV -->
+    <header class="site-header">
+      <div class="brand">Art Gallery</div>
+      <nav class="nav-links">
+        <a href="../Home_page/index.html">Home</a>
+        <a href="../Shop_page/shop.html">Shop</a>
+        <a href="../Courses_page/courses.html">Course</a>
+        <a href="../Artist_page/Artist.html">Artist</a>
+        <a href="../Blog_page/Blog.html">Blog</a>
+        <a  href="../About_page/About_page.html">About</a>
+        <a class="active" class="login-in" href="#">Login In</a>
+        <a class="sign-up" href="../Sign_Up/Sign_form.html">Sign Up</a>
+      </nav>
+      <div onclick=showSidebar() class="menu" ><img width="26"src="Imgs/icons8-menu-100.png" alt=""></div>
+    </header>
+
+
+
+    <!-- Responsiv NAV -->
+    <div class="nav-sidebar">
+        <div onclick=hideSidebar() class="close-menu"><img width="40"src="Imgs/icons8-x-100.png" alt="close-menu"></div>
+      <nav class="nav-links-sidebar">
+        <a href="../Home_page/index.html">Home</a>
+        <a href="../Shop_page/shop.html">Shop</a>
+        <a href="../Courses_page/courses.html">Course</a>
+        <a href="../Artist_page/Artist.html">Artist</a>
+        <a href="../Blog_page/Blog.html">Blog</a>
+        <a  href="../About_page/About_page.html">About</a>
+        <a class="active" class="login-in" href="#">Login In</a>
+        <a class="sign-up" href="../Sign_Up/Sign_form.html">Sign Up</a>
+      </nav>
+
+    </div>
+
+
+        <script>
+      function showSidebar(){
+        const sidebar = document.querySelector('.nav-sidebar');
+        sidebar.style.display = 'flex'
+      }
+      function hideSidebar(){
+        const sidebar = document.querySelector('.nav-sidebar');
+        sidebar.style.display = 'none'
+      }
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+    <div class="container">
+    <h1>login in</h1>
+
+    <form class="frame">
+ 
+        <input type = "text" name = "Email" placeholder="Email" />
+        <input type="password"name="Password" placeholder="Password"/>
+        <div class="sup-frame">
+            <div class="remember-me">
+              <input type = "checkbox" name = "Remember" value = "on"> <span>Remember me?</span>
+            </div>
+            <a href="#">Forgot Password?</a>
+        </div>
+        <input type="button" name="submit" value="Sign in" />
+        <div class="sub-frame-two">
+            <p>Don't have an account? 
+                <a href="../Sign_Up/Sign_form.html" >Sign Up</a>
+            </p>
+        </div>
+    </form>
+
+    </div>
+
+
+
+        <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <div class="brand">Art Gallery</div>
+        <div class="social-icons">
+          <a class="social-icon" href="https://www.facebook.com/" target="_blank"><img src="Imgs/Icons/facebook.png" alt="facebook icon"></a>
+          <a class="social-icon" href="https://www.instagram.com/" target="_blank"><img src="Imgs/Icons/instagram.png" alt="instagram icon"></a>
+          <a class="social-icon" href="https://www.linkedin.com/" target="_blank"><img src="Imgs/Icons/linkedin.png" alt="linkedin icon"></a>
+          <a class="social-icon" href="https://www.youtube.com/" target="_blank"><img src="Imgs/Icons/youtube.png" alt="youtube icon"></a>
+        </div>
+      </div>
+  <div class="footer-columns">
+    <div class="footer-column">
+      <p>Topic</p>
+      <a href="../Location_page/Location.html">Location</a>
+      <a href="../About_page/About_page.html">About</a>
+      <a href="../Student_works/Student_works.html">student works</a>
+    </div>
+    <div class="footer-column">
+      <p>Topic</p>
+      <a href="#">Page</a>
+      <a href="#">Page</a>
+      <a href="#">Page</a>
+    </div>
+  </div>
+    </footer>
+  
+  <p style="color: white; text-align: center; background-color: #2b2b2b; padding: 20px;">© 2025 Art Gallery</p>
+</body>
+</html> 

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Form</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background-color: #1a1a1a;
+      color: rgb(255, 255, 255);
+      padding: 20px;
+
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 15px;
+
+    }
+    td {
+      padding: 6px;
+      vertical-align: top;
+    }
+    input, select {
+      color: white;
+      width: 95%;
+      padding: 6px;
+      border: 1px solid #d2caca;
+      border-radius: 4px;
+      background-color: #454343;
+    }
+    fieldset {
+      border: 1px solid #999;
+      margin-bottom: 15px;
+      padding: 10px;
+    }
+    
+    .actions input {
+      padding: 8px 18px;
+      border: 1px solid #333;
+      border-radius: 5px;
+      background: #454343;
+      cursor: pointer;
+      margin: 5px;
+    }
+    
+     @media (max-width: 768px) {
+
+      table, tr, td {
+        display: block;
+        width: 100%;
+      }
+
+      td {
+        margin-bottom: 10px;
+      }
+
+      td label {
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <fieldset>
+      <table>
+        <tr>
+          <td><label>First Name<span class="required"></span></label></td>
+          <td>
+            <input type="text" required>
+          </td>
+          <td><label>Last Name<span class="required"></span></label></td>
+          <td>
+            <input type="text" required>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <table>
+      <tr>
+        <td><label>Email Address</label></td>
+        <td>
+          <input type="email">
+        </td>
+        <td><label>Courses</label></td>
+        <td>
+          <select>
+            <option>Select</option>
+            <option>Earthly pleasure park</option>
+            <option>The girl with pearls</option>
+            <option>Still life</option>
+            <option>the night</option>
+            <option>Flowers</option>
+            <option>Color island</option>
+          </select>
+        </td>
+      </tr>
+       
+      <tr>
+        <td><label>Employer</label></td>
+        <td><input type="text"></td>
+        <td><label>ID Number<span class="required"></span></label></td>
+        <td>
+          <input type="text" required>
+      </tr>
+    </table>
+
+    <div class="actions">
+      <input type="submit" value="Register">
+      <input type="reset" value="Cancel">
+      <input type="button" value="Edit">
+      <input type="button" value="Back">
+      <input type="button" value="Registration Date">
+    </div>
+  </form>
+  <p style="text-align: center; background-color: #2b2b2b; padding: 20px;">© 2025 Art Gallery</p>
+</body>
+</html>
